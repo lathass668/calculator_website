@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background:linear-gradient(to right,lavender,violet,purple) ;text-align: center;
+        }
+        .mash{
+            font-size: 30px;
+        }
+        input{
+            font-weight: bold;font-size: 20px;text-align: center;
+        }
+        mark{
+              color: blueviolet;font-size: 30px;font-size: bold;
+        }
+        .meem img{
+                  width:400px;  position: absolute;top: 250px;left: 40px;box-shadow: 2px 2px 10px black;
+        }
+        .meem{
+            font-size: 30px;
+        }
+        button{
+             background-color: blue;color: white;border: none;border-radius: 5px;padding:12px;cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="meem">
+    <mark>CM TO INCHES CONVERTER</mark><br><br><br><br>
+    <input type="number" id="mash" placeholder="Enter cm">
+    <button id="mango" onclick="showdata()">Convert</button>
+   
+    <p>Welcome To Convertor</p>
+    <p>Simple Javascript DOM Projects....</p>
+    <p>Using HTML ,CSS ,Javascript DOM</p>
+    <p>Enter Centimeter Value And Click Convert Button.</p> 
+    <p id="container"></p>
+    <img src="cal.jpeg">
+    </div>
+    <script>
+       function showdata(){
+     let cm=document.getElementById("mash").value;
+   
+     let inch=cm/2.54;
+     
+     document.getElementById("container").innerHTML=inch.toFixed(3)+"inches";
+        }
+    </script>
+    
+</body>
+</html>
